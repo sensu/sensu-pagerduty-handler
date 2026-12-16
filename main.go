@@ -624,7 +624,7 @@ func getGroup(event *corev2.Event) (string, error) {
 	if len(config.groupTemplate) > 0 {
 		group, err = templates.EvalTemplate("group", config.groupTemplate, event)
 		if err != nil {
-			return "", fmt.Errorf("failued to evaluate template %s: %v", config.groupTemplate, err)
+			return "", fmt.Errorf("failed to evaluate template %s: %v", config.groupTemplate, err)
 		}
 	} else {
 		group = ""
@@ -642,7 +642,7 @@ func getComponent(event *corev2.Event) (string, error) {
 	if len(config.componentTemplate) > 0 {
 		component, err = templates.EvalTemplate("component", config.componentTemplate, event)
 		if err != nil {
-			return "", fmt.Errorf("failued to evaluate template %s: %v", config.componentTemplate, err)
+			return "", fmt.Errorf("failed to evaluate template %s: %v", config.componentTemplate, err)
 		}
 	} else {
 		component = event.Check.Name
@@ -660,7 +660,7 @@ func getClass(event *corev2.Event) (string, error) {
 	if len(config.classTemplate) > 0 {
 		class, err = templates.EvalTemplate("class", config.classTemplate, event)
 		if err != nil {
-			return "", fmt.Errorf("failued to evaluate template %s: %v", config.classTemplate, err)
+			return "", fmt.Errorf("failed to evaluate template %s: %v", config.classTemplate, err)
 		}
 	} else {
 		class = ""
