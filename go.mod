@@ -1,6 +1,6 @@
 module github.com/sensu/sensu-pagerduty-handler
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/sensu/core/v2 v2.16.1
